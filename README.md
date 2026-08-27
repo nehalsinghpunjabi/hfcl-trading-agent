@@ -2,6 +2,13 @@
 
 Decision-support monitor for HFCL using a liquidity sweep model, VWAP, volume, FVG retraces, structure shifts, and defence/telecom/order-flow news context.
 
+> A local-first, decision-support monitor that combines price structure, news context and timely alerts—while keeping the final trading decision with the user.
+
+**Built with:** Python · Yahoo Finance · Google News RSS · Gmail alerts · Windows notifications · Docker
+
+> [!WARNING]
+> This repository is an educational decision-support tool, not financial advice or automated trading software. Review [DISCLAIMER.md](DISCLAIMER.md) before use.
+
 The first line of output is intentionally simple:
 
 ```text
@@ -28,7 +35,8 @@ Read [DISCLAIMER.md](DISCLAIMER.md) before using this with real money.
 ## Install
 
 ```powershell
-cd "C:\Users\Retika Punjabi\OneDrive\Documents\HFCL"
+git clone https://github.com/nehalsinghpunjabi/hfcl-trading-agent.git
+cd hfcl-trading-agent
 python -m pip install -r requirements.txt
 copy .env.example .env
 notepad .env
