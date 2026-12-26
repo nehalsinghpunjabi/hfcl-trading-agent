@@ -64,14 +64,6 @@ python hfcl_trading_agent.py --no-news
 - `ENTER_LONG`: full bullish confluence detected.
 - `ENTER_SHORT`: full bearish confluence detected.
 
-The script also prints a simplified decision line at the top:
-
-- `WAIT - no clean buy/sell yet`
-- `LOOK FOR BUY - not ready yet`
-- `LOOK FOR SELL - not ready yet`
-- `BUY SETUP READY - confirm chart and risk first`
-- `SELL SETUP READY - confirm chart and risk first`
-
 This tool does not place orders. Always confirm the chart, risk, spread, liquidity, and market condition manually.
 
 ## News Layer
@@ -153,9 +145,6 @@ Fill `.env` locally with your SmartAPI key, client code, PIN, and TOTP secret. D
 - `angelone_connector.py`: optional Angel One read-only profile login.
 - `AGENTS.md`: trading model and behavior notes for future agents.
 - `DEPLOY.md`: cloud container deployment notes.
-- `GITHUB_UPLOAD.md`: commands for uploading this repo to GitHub.
 - `.env.example`: safe template for local secrets.
 
-## GitHub Upload
-
-Follow [GITHUB_UPLOAD.md](GITHUB_UPLOAD.md). Never commit `.env`.
+Never commit `.env`.
